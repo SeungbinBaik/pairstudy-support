@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ふたりスタディ - 友だちと勉強タイマー</title><meta name="description" content="画面の向こうの友だちが、いっしょに勉強してくれます。勉強した日はわたしたちの記録に残り、お休みカードで連続記録をつなげられます。会員登録も、他社の広告もありません。"><meta property="og:type" content="website"><meta property="og:title" content="ふたりスタディ - 友だちと勉強タイマー"><meta property="og:description" content="画面の向こうの友だちが、いっしょに勉強してくれます。勉強した日はわたしたちの記録に残り、お休みカードで連続記録をつなげられます。会員登録も、他社の広告もありません。"><meta property="og:image" content="https://seungbinbaik.github.io/pairstudy-support/icon.png"><meta property="og:image:width" content="512"><meta property="og:image:height" content="512"><meta name="twitter:card" content="summary"><style>:root{--bg:#FFF8F0;--fg:#2B2622;--muted:#6B625A;--accent:#E8743B;--card:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--bg:#1C1A18;--fg:#F2EDE6;--muted:#B3A99E;--accent:#FF9A5C;--card:#26231F}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all}
+:lang(ja){word-break:normal;line-break:strict;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+:lang(zh-Hant){word-break:normal;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:30rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;text-align:center}
+.icon{width:120px;height:120px;border-radius:27px;box-shadow:0 8px 24px rgba(0,0,0,.10)}
+.card{background:var(--card);border-radius:18px;padding:1.4rem 1.2rem;margin:1.2rem 0}
+.lead{font-size:1.3rem;font-weight:700;margin:.2rem 0 .5rem}
+.sub{color:var(--muted);margin:0 0 .4rem}
+.btn{display:block;margin:.8rem auto 0;max-width:20rem;padding:.9rem 1rem;border-radius:999px;color:#fff;background:var(--accent);font-weight:700;text-decoration:none;font-size:1.05rem}
+.btn.store{background:var(--fg);color:var(--bg)}
+.hide{display:none}
+.muted{color:var(--muted);font-size:.9rem}
+footer{margin-top:2rem;color:var(--muted);font-size:.88rem}
+footer a{color:inherit}</style></head>
+<body><div class="wrap">
+<!-- 자랑하기 링크의 안내 페이지(DEC-049): 기기에 맞는 스토어로만 보낸다. 링크에 사람 정보는 없다. -->
+<img class="icon" src="../../icon.png" alt="ふたりスタディ">
+<div class="card">
+  <p class="lead" id="lead">ふたりスタディ - 友だちと勉強タイマー</p>
+  <p class="sub" id="ask">画面の向こうの友だちが、いっしょに勉強してくれます。勉強した日はわたしたちの記録に残り、お休みカードで連続記録をつなげられます。会員登録も、他社の広告もありません。</p>
+  <a class="btn hide" id="go" href="https://apps.apple.com/app/id6837842090">アプリを入手</a>
+  <a class="btn store" id="ios" href="https://apps.apple.com/app/id6837842090">App Store</a>
+  <a class="btn store" id="android" href="https://play.google.com/store/apps/details?id=dev.seungbin.pairstudy&amp;referrer=utm_source%3Dinvite%26utm_medium%3Dshare%26utm_campaign%3Dapp">Google Play</a>
+  <p class="muted hide" id="pc">スマートフォンでこのリンクを開いてください。</p>
+</div>
+<footer><a href="../../#ja" id="support">サポート</a> · <a href="../../privacy.html#ja" id="privacy">プライバシーポリシー</a></footer>
+</div>
+<script>
+(function () {
+  var T = {"ko": {"title": "페어스터디 - 친구랑 공부 타이머", "lead": "페어스터디 - 친구랑 공부 타이머", "ask": "화면 건너편 친구가 같이 공부해요. 공부한 날은 우리 기록에 남고, 쉬는 날 카드로 기록을 이어 가요. 회원가입도, 다른 회사 광고도 없어요.", "go": "앱 받으러 가기", "pc": "휴대폰에서 이 링크를 열어 주세요.", "support": "고객 지원", "privacy": "개인정보 처리방침"}, "ja": {"title": "ふたりスタディ - 友だちと勉強タイマー", "lead": "ふたりスタディ - 友だちと勉強タイマー", "ask": "画面の向こうの友だちが、いっしょに勉強してくれます。勉強した日はわたしたちの記録に残り、お休みカードで連続記録をつなげられます。会員登録も、他社の広告もありません。", "go": "アプリを入手", "pc": "スマートフォンでこのリンクを開いてください。", "support": "サポート", "privacy": "プライバシーポリシー"}, "en": {"title": "Desk Friends: Study Timer", "lead": "Desk Friends: Study Timer", "ask": "Pick a friend who studies with you across the screen. Build a streak, keep it going with weekly day-off cards, and meet new friends. No sign-up, no third-party ads.", "go": "Get the app", "pc": "Please open this link on your phone.", "support": "Support", "privacy": "Privacy Policy"}, "zh-Hant": {"title": "讀書搭檔 - 和朋友一起學習的計時器", "lead": "讀書搭檔 - 和朋友一起學習的計時器", "ask": "螢幕另一邊的朋友會陪你一起讀書。讀過書的日子會留在「我們的紀錄」裡，用休息日卡讓連續紀錄不中斷。不用註冊，也沒有其他公司的廣告。", "go": "前往下載 App", "pc": "請用手機打開這個連結。", "support": "客服支援", "privacy": "隱私權政策"}}, UP = "../../";
+  var lang = (navigator.language || "ko").toLowerCase();
+  var code = /^ko/.test(lang) ? "ko" : /^ja/.test(lang) ? "ja" : /^zh/.test(lang) ? "zh-Hant" : "en";
+  if (code !== document.documentElement.lang) {
+    var p = T[code];
+    document.documentElement.lang = code;
+    document.title = p.title;
+    ["lead", "ask", "go", "pc", "support", "privacy"].forEach(function (id) { document.getElementById(id).textContent = p[id]; });
+    document.getElementById("support").href = UP + "#" + code;
+    document.getElementById("privacy").href = UP + "privacy.html#" + code;
+  }
+  // 어디서 공유했는지(?c=record·room)는 Play 유입 표시(utm_campaign)로만 쓴다.
+  var c = (new URLSearchParams(location.search).get("c") || "app").toLowerCase();
+  if (!/^[a-z]{1,16}$/.test(c)) c = "app";
+  var play = document.getElementById("android");
+  play.href = play.href.replace("utm_campaign%3Dapp", "utm_campaign%3D" + c);
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(ua);
+  var go = document.getElementById("go");
+  // 휴대폰이면 열자마자 그 기기의 스토어로 넘어간다(사용자 2026-12-01 「거치고 바로 리디렉트 시키면 되는데 왜 버튼을 누르게 해야 하냐고」).
+  // 앱 안 브라우저(카카오톡·인스타그램)가 자동으로 넘어가기를 막으면 이 페이지가 남고, 그 기기의 단추 하나가 예비가 된다.
+  // 스크립트가 없으면 두 스토어 단추가 그대로 보인다(HTML 기본값).
+  if (ios || android) {
+    go.href = ios ? document.getElementById("ios").href : play.href;
+    go.classList.remove("hide");
+    document.getElementById("ios").classList.add("hide");
+    play.classList.add("hide");
+    location.replace(go.href);
+  } else {
+    document.getElementById("pc").classList.remove("hide");
+  }
+})();
+</script>
+</body></html>
